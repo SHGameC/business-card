@@ -1,0 +1,28 @@
+body {
+    margin: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.jamol-face {
+    width: 150px;
+    border-radius: 10px;
+}
+
+.card {
+    background-color: #856A5D;
+    width: 400px;
+    display: flex;
+    justify-content: space-around;
+    color: #2E3138;
+    text-align: center;
+    padding: 20px;
+    border-bottom:8px solid #60463B;
+    border-radius: 10px;
+    margin: 0 auto;
+    
+}
+
+.card-requisites {
+    padding-top: 50px;
+    text-shadow: 0px 0px 2px #CCC9E7;
+}
